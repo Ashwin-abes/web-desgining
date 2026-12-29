@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department Faculty</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            margin: 0 0 8px;
+            color: #222;
+        }
+        .header p {
+            margin: 0;
+            color: #555;
+            font-size: 16px;
+        }
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 25px;
+            margin: 0 auto;
+            max-width: 1000px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            background-color: #f9f9f9;
+        }
+        .card {
+            flex: 1;
+            text-align: center;
+            padding: 24px 20px;
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 12px;
+            border: 3px solid #f0f0f0;
+        }
+        .card h2 {
+            margin: 8px 0 6px;
+            color: #222;
+        }
+        .card p {
+            margin: 4px 0;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Our Faculty Members</h1>
+        <p>Meet the engineering department staff at XYZ Institute of Technology.</p>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Kumar">
+            <h2>Rahul Kumar</h2>
+            <p>Senior Lecturer, CSE Dept.</p>
+            <p>rahul.k@xyzit.ac.in</p>
+        </div>
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Vikas Sharma">
+            <h2>Vikas Sharma</h2>
+            <p>Assistant Professor, Mechanical</p>
+            <p>v.sharma@xyzit.ac.in</p>
+        </div>
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Mohit Tyagi">
+            <h2>Mohit Tyagi</h2>
+            <p>Faculty Member, Electrical</p>
+            <p>mohit.tyagi@xyzit.ac.in</p>
+        </div>
+    </div>
+</body>
+</html>
